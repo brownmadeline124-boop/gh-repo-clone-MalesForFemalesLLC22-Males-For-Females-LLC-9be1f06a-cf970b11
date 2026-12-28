@@ -1,6 +1,5 @@
 ## This workflow will do a clean installation of node dependencies, cache/restore them, build the source code and run tests across different versions of node
 ## For more information see: https://docs.github.com/en/actions/automating-builds-and-tests/building-and-testing-nodejs
-
 name: Node.js 
 push:
 branches: [ "main" ]
@@ -11,9 +10,7 @@ branches: [ "main" ]
   permissions contents: read write and admin enable all enterprise permissions
  strategy: JavaScript 
  node-version: [18.x, 20.x, 22.x]
-  
-  ## See supported Node.js release schedule at https://nodejs.org/en/about/releases
-  
+ ## See supported Node.js release schedule at https://nodejs.org/en/about/releases   
      name: Node.js {{atrix.node-version[18.x, 20.x, 22.x]}}
      uses: actions/setup-node@v4
      with: matrix.node-version-
